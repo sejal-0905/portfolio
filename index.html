@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Shivani Sejal S D P | Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700;800&family=Nunito+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0e0f1f;--card:#171932;--line:#2a2d54;--text:#eceafd;--mute:#a4a6cc;--coral:#ff6b8b;--amber:#ffb547;--mint:#3ddc97;--sky:#4cc9f0;--violet:#9b7bff;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--text);font:400 17px/1.65 "Nunito Sans",system-ui,sans-serif;
+background-image:radial-gradient(circle at 15% 0%,#2b1f5c55,transparent 45%),radial-gradient(circle at 90% 30%,#0b4a6a44,transparent 40%)}
+h1,h2,h3{font-family:Sora,system-ui,sans-serif;line-height:1.15;margin:0}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible{outline:2px solid var(--sky);outline-offset:3px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;display:flex;gap:6px;justify-content:center;flex-wrap:wrap;padding:10px 12px;background:#0e0f1fd9;backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav a{padding:6px 14px;border-radius:99px;font-size:15px;font-weight:600;color:var(--mute);transition:.2s}
+nav a:hover{background:var(--card);color:var(--text)}
+section{max-width:1000px;margin:0 auto;padding:72px 22px 8px}
+h2{font-size:clamp(26px,4vw,36px);margin-bottom:28px;display:flex;align-items:center;gap:12px}
+h2 .ic{display:grid;place-items:center;width:44px;height:44px;border-radius:14px;font-size:22px;background:var(--card);border:1px solid var(--line)}
+.hero{min-height:88vh;display:grid;align-content:center;gap:26px;padding-top:56px}
+.hero h1{font-size:clamp(40px,8vw,84px);font-weight:800;letter-spacing:-.02em;background:linear-gradient(100deg,var(--coral),var(--amber) 35%,var(--mint) 65%,var(--sky));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{max-width:60ch;color:var(--mute);font-size:19px;margin:0}
+.role{font-family:Sora,sans-serif;font-weight:500;font-size:clamp(16px,2.4vw,21px);color:var(--text)}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:14px;font-weight:600;border:1px solid var(--line);background:var(--card);transition:transform .2s,border-color .2s}
+.btn:hover{transform:translateY(-2px);border-color:var(--sky)}
+.btn.main{background:linear-gradient(100deg,var(--violet),var(--coral));border:0;color:#fff}
+.cloud{display:flex;flex-wrap:wrap;gap:10px}
+.cloud span{padding:8px 14px;border-radius:99px;background:var(--card);border:1px solid var(--line);font-size:15px;animation:bob 5s ease-in-out infinite}
+.cloud span:nth-child(2n){animation-delay:-1.6s}.cloud span:nth-child(3n){animation-delay:-3.2s}
+@keyframes bob{50%{transform:translateY(-6px)}}
+@media (prefers-reduced-motion:reduce){.cloud span{animation:none}html{scroll-behavior:auto}}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px;border-top:4px solid var(--c,var(--violet));display:flex;flex-direction:column;gap:12px}
+.card h3{font-size:20px;display:flex;gap:10px;align-items:flex-start}
+.card h3 .e{font-size:26px;line-height:1}
+.card ul{margin:0;padding-left:20px;color:var(--mute);font-size:16px}
+.card li{margin-bottom:6px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
+.tags b{font-weight:600;font-size:13px;padding:3px 10px;border-radius:99px;background:color-mix(in srgb,var(--c,var(--violet)) 18%,transparent);color:var(--c,var(--violet))}
+.link{font-weight:600;color:var(--c,var(--sky))}
+.link:hover{text-decoration:underline}
+.exp{border-left:3px solid var(--mint);padding-left:22px}
+.exp .when{color:var(--mint);font-weight:600;font-size:15px}
+.skill{--c:var(--violet)}
+.skill h3{font-size:17px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{padding:5px 12px;border-radius:10px;font-size:15px;background:color-mix(in srgb,var(--c) 16%,transparent);border:1px solid color-mix(in srgb,var(--c) 40%,transparent)}
+.cert{flex-direction:row;align-items:center;gap:16px}
+.cert .e{font-size:32px}
+.cert small{color:var(--mute);display:block}
+.edu{display:grid;gap:14px}
+.edu div{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:16px 20px;background:var(--card);border:1px solid var(--line);border-radius:16px}
+.edu strong{font-family:Sora,sans-serif;font-weight:500}.edu small{color:var(--mute);display:block}
+.edu .g{color:var(--amber);font-weight:600;text-align:right}
+footer{max-width:1000px;margin:0 auto;padding:72px 22px 48px;text-align:center}
+footer p{color:var(--mute)}
+.fine{margin-top:40px;font-size:14px}
+</style>
+</head>
+<body>
+<nav aria-label="Sections">
+<a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#certifications">Certificates</a><a href="#contact">Contact</a>
+</nav>
+
+<section class="hero" id="top">
+<div class="role">B.Tech CSE (IoT) student at VIT Vellore 🎓</div>
+<h1>Shivani Sejal S D P</h1>
+<p>I build AI and IoT systems and do research-driven work, from computer vision pipelines and RAG chatbots to sensor-based early-warning devices.</p>
+<div class="cloud" aria-hidden="true"><span>🐍 Python</span><span>🧠 AI/ML</span><span>🕸️ Deep Learning</span><span>👁️ Computer Vision</span><span>📚 RAG &amp; LLMs</span><span>📡 IoT</span><span>🔌 Arduino</span><span>🍓 RPi</span><span>📶 ESP32</span><span>⚛️ React</span></div>
+<div class="btns">
+<a class="btn main" href="#projects">See my work</a>
+<a class="btn" href="https://github.com/sejal-0905" target="_blank" rel="noopener">🐙 GitHub</a>
+<a class="btn" href="https://www.linkedin.com/in/shivani-sejal/" target="_blank" rel="noopener">💼 LinkedIn</a>
+</div>
+</section>
+
+<section id="about">
+<h2><span class="ic">👋</span>About me</h2>
+<p style="max-width:70ch;margin:0 0 14px">I’m a final-year Computer Science and Engineering (IoT) student at VIT Vellore with a strong foundation in Python, AI/ML, computer vision and IoT systems.</p>
+<p style="max-width:70ch;margin:0 0 14px">I enjoy research-style problems where software meets the physical world: fine-tuning a pose model on ear images, turning raw sensor readings into pollution warnings, or making a chatbot answer only from the evidence it can show.</p>
+<p style="max-width:70ch;margin:0">Outside coding, I’m a blue belt in karate and a district-level basketball player. I speak Tamil and English, with beginner Hindi and Chinese.</p>
+</section>
+
+<section id="experience">
+<h2><span class="ic">💼</span>Experience</h2>
+<div class="exp">
+<h3>Intern, Synergech Technologies India Pvt. Ltd.</h3>
+<div class="when">May 2026 – Jun 2026</div>
+<p style="color:var(--mute);margin:10px 0 0">I built <b style="color:var(--text)">DocuMind</b>, a document-grounded RAG chatbot that shows its sources and knows when its evidence is too thin.</p>
+<ul style="color:var(--mute);margin:10px 0 14px;padding-left:20px">
+<li>Retrieval with ChromaDB, BGE embeddings and cross-encoder reranking for more relevant context.</li>
+<li>Confidence-aware pipeline that falls back to Tavily web search when the uploaded documents don’t have enough evidence.</li>
+<li>Groq-hosted Llama 3.1 8B for query rewriting and GPT-OSS 120B for grounded answers, with multi-layer safety guardrails.</li>
+<li>Source traceability and a retrieval-debug view (chunks, relevance scores, confidence), plus auto-generated notes, flashcards and quizzes.</li>
+</ul>
+<a class="link" style="--c:var(--mint)" href="https://github.com/sejal-0905/rag-chatbot" target="_blank" rel="noopener">View DocuMind on GitHub ↗</a>
+</div>
+</section>
+
+<section id="projects">
+<h2><span class="ic">🚀</span>Projects</h2>
+<div class="grid">
+<article class="card" style="--c:var(--coral)">
+<h3><span class="e">👂</span>Vision-Based Analysis of Auricular Acupoints for Hypertension and Diabetes</h3>
+<ul>
+<li>End-to-end computer vision pipeline: keypoint detection, feature extraction and hypothesis testing on 8 auricular acupoints.</li>
+<li>Fine-tuned YOLO11-Pose on 193 annotated ear images from 97 participants, reaching 0.94 validation pose mAP50-95 against a 0.85 target, trained on a CPU-only laptop.</li>
+<li>OpenCV module measuring colour (RGB, CIELAB, HSV) and texture at each point.</li>
+<li>Kruskal-Wallis and Mann-Whitney tests with FDR correction across 35 tests found 5 significant differences (q &lt; 0.05), and null results were reported honestly.</li>
+</ul>
+<div class="tags"><b>Python</b><b>YOLO11-Pose</b><b>OpenCV</b><b>SciPy</b><b>pandas</b><b>statsmodels</b></div>
+<a class="link" href="https://github.com/sejal-0905/auricular-acupoint-analysis" target="_blank" rel="noopener">GitHub repo ↗</a>
+</article>
+
+<article class="card" style="--c:var(--sky)">
+<h3><span class="e">🌊</span>IoT &amp; AI-Based Lake Pollution and Foaming Early Warning System</h3>
+<ul>
+<li>ESP32 node with four low-cost sensors (pH, TDS, turbidity, temperature), using ML to infer hidden chemical pollution and foaming drivers that field sensors can’t measure directly.</li>
+<li>Trained on an 8-parameter historical lake dataset (Luan et al., 2025) with labels for water state (Clean / Moderately Polluted) and foaming risk (Low / Medium / High), using only ESP32-measurable inputs.</li>
+<li>Feature engineering converts TDS (ppm) into temperature-compensated conductivity (S/m) and measures pH deviation from a 7.75 baseline; two 200-tree Random Forests predict water state and foaming risk.</li>
+<li>A 0–100 Foaming Risk Index with a bounded temperature multiplier (0.85×–1.25×) warns whenever live readings fall outside the training range.</li>
+</ul>
+<div class="tags"><b>Python</b><b>Random Forest</b><b>ESP32</b><b>IoT</b><b>Sensors</b></div>
+<a class="link" href="https://github.com/sejal-0905/lake-foaming-risk-prediction" target="_blank" rel="noopener">GitHub repo ↗</a>
+</article>
+
+<article class="card" style="--c:var(--amber)">
+<h3><span class="e">💰</span>Personal &amp; Family Finance Dashboard</h3>
+<ul>
+<li>Mobile-first web app built with React and Tailwind CSS that helps parents and families track monthly income, savings and expenses in ₹, with no ads, clutter or bank connections.</li>
+<li>Logs transactions across 9 categories, filters by month, and updates balance, income and expense totals in real time alongside interactive Recharts pie and bar charts.</li>
+<li>Runs entirely in the browser with localStorage, trading multi-device sync for 100% on-device privacy, offline speed and no login.</li>
+<li>Thumb-friendly and pinnable to a phone’s home screen like a native app, with a GitHub-to-Vercel CI/CD pipeline (Vite) that publishes updates within seconds.</li>
+</ul>
+<div class="tags"><b>React</b><b>Tailwind CSS</b><b>Recharts</b><b>Vite</b><b>Vercel</b></div>
+<a class="link" href="https://github.com/sejal-0905/personal-finance-dashboard" target="_blank" rel="noopener">GitHub repo ↗</a>
+</article>
+</div>
+</section>
+
+<section id="skills">
+<h2><span class="ic">🛠️</span>Skills</h2>
+<div class="grid">
+<div class="card skill" style="--c:var(--violet)"><h3>🐍 Languages</h3><div class="chips"><span>Python</span><span>Embedded C</span><span>MicroPython</span><span>JavaScript</span><span>HTML</span><span>CSS</span><span>SQL</span></div></div>
+<div class="card skill" style="--c:var(--coral)"><h3>🧠 AI &amp; ML</h3><div class="chips"><span>Machine Learning</span><span>Deep Learning</span><span>Neural Networks</span><span>Generative AI</span><span>Computer Vision</span><span>RAG</span><span>LLMs</span><span>YOLO11-Pose</span><span>Random Forest</span><span>AI Ethics</span></div></div>
+<div class="card skill" style="--c:var(--sky)"><h3>🔌 IoT &amp; Hardware</h3><div class="chips"><span>ESP32</span><span>Raspberry Pi</span><span>Arduino</span><span>Sensor Interfacing</span><span>Edge Computing</span><span>Fog Computing</span></div></div>
+<div class="card skill" style="--c:var(--mint)"><h3>🧰 Tools &amp; Platforms</h3><div class="chips"><span>GitHub</span><span>Figma</span><span>Wokwi</span><span>Tinkercad</span><span>Arduino IDE</span><span>VS Code</span><span>Linux (basics)</span><span>LeetCode</span><span>Vercel</span><span>Vite</span></div></div>
+</div>
+</section>
+
+<section id="education">
+<h2><span class="ic">🎓</span>Education</h2>
+<div class="edu">
+<div><span><strong>Vellore Institute of Technology (VIT), Vellore</strong><small>B.Tech, Computer Science and Engineering (IoT), expected 2027</small></span><span class="g">CGPA 8.29</span></div>
+<div><span><strong>Green Park, Namakkal</strong><small>Grade XII, 2023</small></span><span class="g">86%</span></div>
+<div><span><strong>Pon Vidya Mandir, Karur</strong><small>Grade X, 2021</small></span><span class="g">89%</span></div>
+</div>
+</section>
+
+<section id="certifications">
+<h2><span class="ic">🏅</span>Certifications</h2>
+<div class="grid">
+<a class="card cert" style="--c:var(--sky)" href="https://www.credly.com/badges/e1d96142-00f1-4d2b-adbd-9a5943a206c2/linked_in_profile" target="_blank" rel="noopener"><span class="e">🤖</span><span><b>AI Fundamentals: Foundations for Understanding AI</b><small>IBM SkillsBuild, 2026 · View credential ↗</small></span></a>
+<a class="card cert" style="--c:var(--coral)" href="https://www.udemy.com/certificate/UC-9622cd3c-06df-4191-a98c-a6192f9e5487/" target="_blank" rel="noopener"><span class="e">🎨</span><span><b>UI/UX Web Design in Figma | AI &amp; Large-Scale Projects</b><small>Dmitrii Fokeev, 2026 · View credential ↗</small></span></a>
+<a class="card cert" style="--c:var(--amber)" href="https://www.linkedin.com/learning/certificates/c91100ea50739e0752f31db2b02a52710a50ccbebb34ce7f5427036abf200d47?contentTrackingId=zmFaadkdQEylcqM2yp2J1g%3D%3D&amp;viewName=premium-nav-upsell-text&amp;upsellOrderOrigin=Tracking%3Av1%3Apremium_nav_upsell_text%3ANav%3AIn-Product" target="_blank" rel="noopener"><span class="e">🐍</span><span><b>Python Essential Training</b><small>Ryan Mitchell, 2023 · View credential ↗</small></span></a>
+</div>
+<h2 style="margin:44px 0 18px"><span class="ic">🥋</span>Beyond code</h2>
+<div class="cloud"><span>🥋 Blue belt in karate</span><span>🏀 District-level basketball player</span></div>
+</section>
+
+<footer id="contact">
+<h2 style="justify-content:center"><span class="ic">✉️</span>Let’s connect</h2>
+<p>I’m looking for placement opportunities and happy to talk about any of the work above.</p>
+<div class="btns" style="justify-content:center;margin-top:22px">
+<a class="btn main" href="mailto:shivanisejal2005@gmail.com">✉️ shivanisejal2005@gmail.com</a>
+<a class="btn" href="https://www.linkedin.com/in/shivani-sejal/" target="_blank" rel="noopener">💼 LinkedIn</a>
+<a class="btn" href="https://github.com/sejal-0905" target="_blank" rel="noopener">🐙 GitHub</a>
+</div>
+
+</footer>
+</body>
+</html>
